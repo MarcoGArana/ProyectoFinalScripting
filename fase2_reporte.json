@@ -1,0 +1,51 @@
+{
+  "overall_status": "CRITICAL",
+  "metrics": {
+    "ram": {
+      "unit": "MiB",
+      "total": 1973.0,
+      "used": 1544.0,
+      "available": 429.0,
+      "status": "NORMAL",
+      "used_percent": 78.3
+    },
+    "cpu": {
+      "unit": "percent",
+      "status": "WARNING",
+      "value": 87.5
+    },
+    "disk": {
+      "available": "1.8G",
+      "used": "4.7G",
+      "used_percent": 73.0,
+      "status": "NORMAL",
+      "size": "6.9G"
+    },
+    "logs": {
+      "total": 150.0,
+      "warning": 50.0,
+      "critical": 50.0,
+      "status": "CRITICAL",
+      "info": 50.0
+    }
+  },
+  "timestamp": "2026-07-06T18:48:00",
+  "thresholds": {
+    "log_critical": {
+      "warning": 1,
+      "critical": 10
+    },
+    "ram": {
+      "warning": 80,
+      "critical": 95
+    },
+    "cpu": {
+      "warning": 70,
+      "critical": 90
+    },
+    "disk": {
+      "warning": 80,
+      "critical": 90
+    }
+  }
+}
